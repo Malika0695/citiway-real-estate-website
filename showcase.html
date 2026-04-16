@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Citiway Real Estate - Website Showcase</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Jost', 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+      color: #333;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* ===== HEADER ===== */
+    header {
+      background: #fff;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+      padding: 20px 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .header-content {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 24px;
+      font-weight: 800;
+      color: #0066cc;
+    }
+
+    .logo-icon {
+      width: 48px;
+      height: 48px;
+      background: linear-gradient(135deg, #0066cc 0%, #00a8cc 100%);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 20px;
+      font-weight: 700;
+    }
+
+    nav a {
+      margin-left: 32px;
+      color: #333;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #0066cc;
+    }
+
+    /* ===== HERO SECTION ===== */
+    .hero {
+      padding: 60px 0;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      font-weight: 800;
+      color: #1a1a2e;
+      margin-bottom: 16px;
+      line-height: 1.2;
+    }
+
+    .hero p {
+      font-size: 18px;
+      color: #666;
+      margin-bottom: 32px;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .cta-buttons {
+      display: flex;
+      gap: 16px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 14px 32px;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: 600;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      transition: all 0.3s;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #0066cc 0%, #00a8cc 100%);
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(0, 102, 204, 0.3);
+    }
+
+    .btn-secondary {
+      background: #fff;
+      color: #0066cc;
+      border: 2px solid #0066cc;
+    }
+
+    .btn-secondary:hover {
+      background: #f0f6ff;
+    }
+
+    /* ===== PREVIEW SECTION ===== */
+    .preview-section {
+      padding: 60px 0;
+    }
+
+    .preview-title {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .preview-title h2 {
+      font-size: 36px;
+      font-weight: 800;
+      color: #1a1a2e;
+      margin-bottom: 12px;
+    }
+
+    .preview-title p {
+      font-size: 16px;
+      color: #666;
+    }
+
+    .preview-container {
+      background: #fff;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 12px 48px rgba(0, 0, 0, 0.15);
+      margin-bottom: 40px;
+    }
+
+    .preview-iframe {
+      width: 100%;
+      height: 800px;
+      border: none;
+    }
+
+    /* ===== FEATURES SECTION ===== */
+    .features-section {
+      padding: 60px 0;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+
+    .section-title h2 {
+      font-size: 36px;
+      font-weight: 800;
+      color: #1a1a2e;
+      margin-bottom: 12px;
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 32px;
+      margin-bottom: 60px;
+    }
+
+    .feature-card {
+      background: #fff;
+      padding: 32px;
+      border-radius: 12px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+      transition: all 0.3s;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.15);
+    }
+
+    .feature-icon {
+      width: 60px;
+      height: 60px;
+      background: linear-gradient(135deg, #0066cc 0%, #00a8cc 100%);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 28px;
+      margin-bottom: 16px;
+    }
+
+    .feature-card h3 {
+      font-size: 20px;
+      font-weight: 700;
+      color: #1a1a2e;
+      margin-bottom: 12px;
+    }
+
+    .feature-card p {
+      font-size: 14px;
+      color: #666;
+      line-height: 1.8;
+    }
+
+    /* ===== BRANDING SECTION ===== */
+    .branding-section {
+      padding: 60px 0;
+      background: #f8fafc;
+      border-radius: 16px;
+      margin: 60px 0;
+      padding: 60px 40px;
+    }
+
+    .branding-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .branding-content h2 {
+      font-size: 32px;
+      font-weight: 800;
+      color: #1a1a2e;
+      margin-bottom: 24px;
+    }
+
+    .branding-content p {
+      font-size: 16px;
+      color: #666;
+      margin-bottom: 16px;
+      line-height: 1.8;
+    }
+
+    .color-palette {
+      display: flex;
+      gap: 16px;
+      margin-top: 24px;
+      flex-wrap: wrap;
+    }
+
+    .color-box {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .color-swatch {
+      width: 80px;
+      height: 80px;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    .color-name {
+      font-size: 12px;
+      font-weight: 600;
+      color: #666;
+      text-align: center;
+    }
+
+    .team-info {
+      background: #fff;
+      padding: 24px;
+      border-radius: 12px;
+      margin-top: 24px;
+    }
+
+    .team-info h3 {
+      font-size: 18px;
+      font-weight: 700;
+      color: #1a1a2e;
+      margin-bottom: 16px;
+    }
+
+    .team-member {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid #e5e8ec;
+    }
+
+    .team-member:last-child {
+      border-bottom: none;
+    }
+
+    .team-member-name {
+      font-weight: 600;
+      color: #1a1a2e;
+    }
+
+    .team-member-role {
+      font-size: 12px;
+      color: #999;
+    }
+
+    /* ===== STATS SECTION ===== */
+    .stats-section {
+      padding: 60px 0;
+      background: linear-gradient(135deg, #0066cc 0%, #00a8cc 100%);
+      color: #fff;
+      border-radius: 16px;
+      margin: 60px 0;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 40px;
+      text-align: center;
+    }
+
+    .stat-item h3 {
+      font-size: 36px;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+
+    .stat-item p {
+      font-size: 14px;
+      opacity: 0.9;
+    }
+
+    /* ===== TECH STACK SECTION ===== */
+    .tech-section {
+      padding: 60px 0;
+    }
+
+    .tech-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 24px;
+    }
+
+    .tech-item {
+      background: #fff;
+      padding: 24px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    }
+
+    .tech-item i {
+      font-size: 32px;
+      color: #0066cc;
+      margin-bottom: 12px;
+    }
+
+    .tech-item p {
+      font-weight: 600;
+      color: #1a1a2e;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background: #1a1a2e;
+      color: #fff;
+      padding: 40px 0;
+      margin-top: 80px;
+    }
+
+    .footer-content {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 40px;
+      margin-bottom: 40px;
+    }
+
+    .footer-col h4 {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+
+    .footer-col p {
+      font-size: 14px;
+      opacity: 0.8;
+      line-height: 1.8;
+    }
+
+    .footer-col a {
+      display: block;
+      font-size: 14px;
+      opacity: 0.8;
+      text-decoration: none;
+      margin-bottom: 8px;
+      transition: opacity 0.3s;
+    }
+
+    .footer-col a:hover {
+      opacity: 1;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      padding-top: 24px;
+      text-align: center;
+      font-size: 14px;
+      opacity: 0.8;
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 32px;
+      }
+
+      .branding-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .preview-iframe {
+        height: 600px;
+      }
+
+      nav {
+        display: none;
+      }
+
+      .cta-buttons {
+        flex-direction: column;
+      }
+
+      .btn {
+        width: 100%;
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <div class="container">
+      <div class="header-content">
+        <div class="logo">
+          <div class="logo-icon">C</div>
+          <span>Citiway</span>
+        </div>
+        <nav>
+          <a href="#preview">Preview</a>
+          <a href="#features">Features</a>
+          <a href="#branding">Branding</a>
+          <a href="#tech">Technology</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero">
+    <div class="container">
+      <h1>Citiway Real Estate Website</h1>
+      <p>A professionally rebranded blog and insights platform showcasing Dubai's premier real estate opportunities with modern design and responsive functionality.</p>
+      <div class="cta-buttons">
+        <a href="index.html" class="btn btn-primary" target="_blank">
+          <i class="fas fa-external-link-alt"></i> View Live Site
+        </a>
+        <a href="#preview" class="btn btn-secondary">
+          <i class="fas fa-eye"></i> See Preview
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PREVIEW SECTION ===== -->
+  <section class="preview-section" id="preview">
+    <div class="container">
+      <div class="preview-title">
+        <h2>Live Preview</h2>
+        <p>Interactive preview of the rebranded Citiway Real Estate website</p>
+      </div>
+      <div class="preview-container">
+        <iframe src="index.html" class="preview-iframe" title="Citiway Real Estate Website"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURES SECTION ===== -->
+  <section class="features-section" id="features">
+    <div class="container">
+      <div class="section-title">
+        <h2>Key Features</h2>
+        <p>Comprehensive website with modern real estate functionality</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-newspaper"></i>
+          </div>
+          <h3>Blog & Insights</h3>
+          <p>Curated articles on Dubai's real estate market, investment opportunities, and community guides written by Citiway's expert team.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-users"></i>
+          </div>
+          <h3>Team Showcase</h3>
+          <p>Meet Citiway's professional team including Fayez Kamal (General Manager), Asad Qadeer, and Carla Castillo with direct contact information.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-search"></i>
+          </div>
+          <h3>Advanced Search</h3>
+          <p>Powerful search functionality with filters for property type, price range, location, and bedrooms to find the perfect property.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-home"></i>
+          </div>
+          <h3>Property Listings</h3>
+          <p>Featured property showcase with detailed information, pricing, specifications, and quick contact options for inquiries.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-envelope"></i>
+          </div>
+          <h3>Contact Forms</h3>
+          <p>Easy-to-use contact forms for property inquiries, agent consultations, and general information requests with GDPR compliance.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-mobile-alt"></i>
+          </div>
+          <h3>Responsive Design</h3>
+          <p>Fully responsive layout that adapts seamlessly to desktop, tablet, and mobile devices for optimal user experience.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BRANDING SECTION ===== -->
+  <section class="branding-section" id="branding">
+    <div class="container">
+      <div class="branding-grid">
+        <div class="branding-content">
+          <h2>Branding & Design</h2>
+          <p><strong>Company:</strong> Citiway Real Estate, a leading property broker in Dubai, UAE.</p>
+          <p><strong>Location:</strong> 205, Bayswater Tower, Business Bay, Dubai</p>
+          <p><strong>Phone:</strong> +971 4 277 2373</p>
+          <p><strong>Email:</strong> info@citiway.com</p>
+
+          <div class="color-palette">
+            <div class="color-box">
+              <div class="color-swatch" style="background: #0066cc;"></div>
+              <span class="color-name">Primary Blue</span>
+            </div>
+            <div class="color-box">
+              <div class="color-swatch" style="background: #00a8cc;"></div>
+              <span class="color-name">Teal</span>
+            </div>
+            <div class="color-box">
+              <div class="color-swatch" style="background: #0052a3;"></div>
+              <span class="color-name">Dark Blue</span>
+            </div>
+            <div class="color-box">
+              <div class="color-swatch" style="background: #1a1a2e;"></div>
+              <span class="color-name">Dark Text</span>
+            </div>
+          </div>
+
+          <div class="team-info">
+            <h3>Team Members</h3>
+            <div class="team-member">
+              <div>
+                <div class="team-member-name">Fayez Kamal</div>
+                <div class="team-member-role">General Manager</div>
+              </div>
+            </div>
+            <div class="team-member">
+              <div>
+                <div class="team-member-name">Asad Qadeer</div>
+                <div class="team-member-role">Professional Realtor</div>
+              </div>
+            </div>
+            <div class="team-member">
+              <div>
+                <div class="team-member-name">Carla Castillo</div>
+                <div class="team-member-role">CRM Specialist</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div style="background: #fff; padding: 40px; border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.1);">
+            <h3 style="font-size: 24px; font-weight: 800; color: #1a1a2e; margin-bottom: 24px;">Design Highlights</h3>
+            <ul style="list-style: none;">
+              <li style="padding: 12px 0; border-bottom: 1px solid #e5e8ec; display: flex; align-items: center; gap: 12px;">
+                <i class="fas fa-check" style="color: #0066cc;"></i>
+                <span>Modern gradient branding</span>
+              </li>
+              <li style="padding: 12px 0; border-bottom: 1px solid #e5e8ec; display: flex; align-items: center; gap: 12px;">
+                <i class="fas fa-check" style="color: #0066cc;"></i>
+                <span>Professional typography</span>
+              </li>
+              <li style="padding: 12px 0; border-bottom: 1px solid #e5e8ec; display: flex; align-items: center; gap: 12px;">
+                <i class="fas fa-check" style="color: #0066cc;"></i>
+                <span>Intuitive navigation</span>
+              </li>
+              <li style="padding: 12px 0; border-bottom: 1px solid #e5e8ec; display: flex; align-items: center; gap: 12px;">
+                <i class="fas fa-check" style="color: #0066cc;"></i>
+                <span>Smooth animations</span>
+              </li>
+              <li style="padding: 12px 0; border-bottom: 1px solid #e5e8ec; display: flex; align-items: center; gap: 12px;">
+                <i class="fas fa-check" style="color: #0066cc;"></i>
+                <span>Mobile optimized</span>
+              </li>
+              <li style="padding: 12px 0; display: flex; align-items: center; gap: 12px;">
+                <i class="fas fa-check" style="color: #0066cc;"></i>
+                <span>SEO friendly</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STATS SECTION ===== -->
+  <section class="stats-section">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <h3>3</h3>
+          <p>Featured Blog Posts</p>
+        </div>
+        <div class="stat-item">
+          <h3>3</h3>
+          <p>Expert Team Members</p>
+        </div>
+        <div class="stat-item">
+          <h3>100%</h3>
+          <p>Responsive Design</p>
+        </div>
+        <div class="stat-item">
+          <h3>∞</h3>
+          <p>Scalable Architecture</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TECHNOLOGY SECTION ===== -->
+  <section class="tech-section" id="tech">
+    <div class="container">
+      <div class="section-title">
+        <h2>Technology Stack</h2>
+        <p>Built with modern web technologies</p>
+      </div>
+      <div class="tech-grid">
+        <div class="tech-item">
+          <i class="fab fa-html5"></i>
+          <p>HTML5</p>
+        </div>
+        <div class="tech-item">
+          <i class="fab fa-css3-alt"></i>
+          <p>CSS3</p>
+        </div>
+        <div class="tech-item">
+          <i class="fab fa-js-square"></i>
+          <p>JavaScript</p>
+        </div>
+        <div class="tech-item">
+          <i class="fas fa-mobile-alt"></i>
+          <p>Responsive</p>
+        </div>
+        <div class="tech-item">
+          <i class="fas fa-paint-brush"></i>
+          <p>Modern Design</p>
+        </div>
+        <div class="tech-item">
+          <i class="fas fa-bolt"></i>
+          <p>Fast Performance</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-col">
+          <h4>About Citiway</h4>
+          <p>Citiway Real Estate is a leading property broker in Dubai, UAE, specializing in luxury villas, apartments, and commercial properties with exceptional customer service.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Information</h4>
+          <p><strong>Address:</strong> 205, Bayswater Tower, Business Bay, Dubai, UAE</p>
+          <p><strong>Phone:</strong> +971 4 277 2373</p>
+          <p><strong>Email:</strong> info@citiway.com</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <a href="index.html">View Website</a>
+          <a href="#preview">Live Preview</a>
+          <a href="#features">Features</a>
+          <a href="#branding">Branding</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Citiway Real Estate. All rights reserved. | Website Showcase</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

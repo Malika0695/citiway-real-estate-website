@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog – RealHomes Ultra</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ===== TOP HEADER ===== -->
+  <header class="site-header">
+    <div class="header-inner container">
+      <a href="#" class="site-logo">
+        <div class="logo-icon">
+          <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="30" cy="30" r="28" fill="#0066cc" opacity="0.1"/>
+            <circle cx="30" cy="30" r="24" fill="none" stroke="#0066cc" stroke-width="2"/>
+            <text x="30" y="35" font-size="20" font-weight="bold" text-anchor="middle" fill="#0066cc" font-family="Arial">C</text>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <span class="logo-real">CITI</span>
+          <span class="logo-homes">WAY</span>
+        </div>
+      </a>
+
+      <nav class="main-nav">
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li class="has-dropdown">
+            <a href="#">Real Estate <i class="fa fa-chevron-down"></i></a>
+            <ul class="dropdown">
+              <li><a href="#">Properties Grid Layout</a></li>
+              <li><a href="#">Properties List Layout</a></li>
+              <li><a href="#">Properties Gallery</a></li>
+              <li><a href="#">Agents</a></li>
+              <li><a href="#">Agencies</a></li>
+              <li><a href="#">FAQs</a></li>
+            </ul>
+          </li>
+          <li class="has-dropdown">
+            <a href="#">Property Single <i class="fa fa-chevron-down"></i></a>
+            <ul class="dropdown">
+              <li><a href="#">Sidebar Layout</a></li>
+              <li><a href="#">Fullwidth Layout</a></li>
+            </ul>
+          </li>
+          <li class="active"><a href="#">Blog</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-right">
+          <a href="tel:+97142772373" class="header-phone">
+            <i class="fa fa-phone"></i> +971 4 277 2373
+          </a>
+        <button class="favorites-btn">
+          <i class="fa fa-heart"></i>
+          <span>My Favorites</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Search Bar -->
+    <div class="search-bar-wrap">
+      <div class="container search-bar-inner">
+        <div class="search-field keyword-field">
+          <i class="fa fa-search"></i>
+          <input type="text" placeholder="Keyword" />
+        </div>
+        <div class="search-field">
+          <select>
+            <option>All Main Locations</option>
+            <option>New York</option>
+            <option>Los Angeles</option>
+            <option>Miami</option>
+          </select>
+        </div>
+        <div class="search-field">
+          <select>
+            <option>All Status</option>
+            <option>For Sale</option>
+            <option>For Rent</option>
+          </select>
+        </div>
+        <div class="search-field">
+          <select>
+            <option>All Types</option>
+            <option>Apartment</option>
+            <option>Villa</option>
+            <option>Office</option>
+          </select>
+        </div>
+        <div class="search-features">
+          <i class="fa fa-plus-circle"></i>
+          <span>Looking for certain features</span>
+        </div>
+        <div class="search-actions">
+          <button class="btn-advance-search"><i class="fa fa-search-plus"></i> Advance Search</button>
+          <button class="btn-search">Search</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main class="main-content">
+    <div class="container main-grid">
+
+      <!-- LEFT: Blog Posts -->
+      <div class="blog-main">
+
+        <!-- Breadcrumb -->
+        <nav class="breadcrumb">
+          <a href="#">Home</a>
+          <span class="breadcrumb-sep"><i class="fa fa-chevron-right"></i></span>
+          <span class="breadcrumb-current">Blog</span>
+        </nav>
+
+        <!-- Section Title -->
+        <div class="section-heading">
+          <h1>News</h1>
+          <p>Check out market updates</p>
+        </div>
+
+        <!-- Blog Post 1 -->
+        <article class="blog-post">
+          <div class="post-thumbnail">
+            <a href="#">
+              <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=900&q=80" alt="Dubai luxury property" />
+            </a>
+            <div class="post-author-overlay">
+              <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Fayez Kamal" class="author-avatar" />
+              <span>By <a href="#">Fayez Kamal</a></span>
+            </div>
+          </div>
+          <div class="post-meta">
+            <span class="post-date"><i class="far fa-calendar-alt"></i> April 10, 2026</span>
+            <a href="#" class="post-category cat-luxury">Luxury</a>
+          </div>
+          <h2 class="post-title">
+            <a href="#">Dubai's Real Estate Market: Investment Opportunities in 2026</a>
+          </h2>
+          <p class="post-excerpt">Discover the latest trends in Dubai's luxury real estate market. Learn about prime investment locations, emerging communities, and how to make the right decision when buying or renting premium properties in Dubai.</p>
+        </article>
+
+        <!-- Blog Post 2 -->
+        <article class="blog-post">
+          <div class="post-thumbnail">
+            <a href="#">
+              <img src="https://images.unsplash.com/photo-1556909172-54557c7e4fb7?w=900&q=80" alt="Modern apartment Dubai" />
+            </a>
+            <div class="post-author-overlay">
+              <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Asad Qadeer" class="author-avatar" />
+              <span>By <a href="#">Asad Qadeer</a></span>
+            </div>
+          </div>
+          <div class="post-meta">
+            <span class="post-date"><i class="far fa-calendar-alt"></i> April 5, 2026</span>
+            <a href="#" class="post-category cat-luxury">Investment</a>
+          </div>
+          <h2 class="post-title">
+            <a href="#">Renting vs. Buying in Dubai: A Comprehensive Guide for Expats</a>
+          </h2>
+          <p class="post-excerpt">Understand the pros and cons of renting versus buying property in Dubai. Our expert analysis covers market trends, financing options, and practical tips to help you make the best decision for your lifestyle and financial goals.</p>
+        </article>
+
+        <!-- Blog Post 3 -->
+        <article class="blog-post">
+          <div class="post-thumbnail">
+            <a href="#">
+              <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=900&q=80" alt="Villa in Dubai" />
+            </a>
+            <div class="post-author-overlay">
+              <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Carla Castillo" class="author-avatar" />
+              <span>By <a href="#">Carla Castillo</a></span>
+            </div>
+          </div>
+          <div class="post-meta">
+            <span class="post-date"><i class="far fa-calendar-alt"></i> March 28, 2026</span>
+            <a href="#" class="post-category cat-market">Community Guide</a>
+          </div>
+          <h2 class="post-title">
+            <a href="#">Exploring Dubai's Most Sought-After Communities: A 2026 Guide</a>
+          </h2>
+          <p class="post-excerpt">From Palm Jumeirah to Downtown Dubai, explore the characteristics, amenities, and investment potential of Dubai's most prestigious communities. Find the perfect neighborhood that matches your lifestyle and budget.</p>
+        </article>
+
+        <!-- Pagination -->
+        <div class="pagination">
+          <a href="#" class="page-num active">1</a>
+          <span class="page-sep">|</span>
+          <a href="#" class="page-num">2</a>
+          <span class="page-sep">|</span>
+          <a href="#" class="page-next">Next <i class="fa fa-chevron-right"></i></a>
+        </div>
+
+      </div><!-- /blog-main -->
+
+      <!-- RIGHT: Sidebar -->
+      <aside class="blog-sidebar">
+
+        <!-- Search Widget -->
+        <div class="widget widget-search">
+          <h3 class="widget-title">Search</h3>
+          <div class="widget-search-form">
+            <input type="search" placeholder="" />
+            <button class="btn-sidebar-search">Search</button>
+          </div>
+        </div>
+
+        <!-- Recent Posts Widget -->
+        <div class="widget widget-recent-posts">
+          <h3 class="widget-title">Recent Posts</h3>
+          <ul class="recent-posts-list">
+            <li><a href="#">As The Real Estate Market Heats Up, Here's How First-Time Buyers Can Keep Their Cool</a></li>
+            <li><a href="#">Land Trading Grows Hotter, Simple Steps For Early Entrants To Avoid Stressful Mistakes</a></li>
+            <li><a href="#">Here's How First-Time Buyers Can Keep Their Cool As The Real Estate Market Heats Up</a></li>
+            <li><a href="#">Dramatically Benchmark Corporate Leadership Via Scalable Deliverables</a></li>
+          </ul>
+        </div>
+
+        <!-- Agents Widget -->
+        <div class="widget widget-agents">
+          <h3 class="widget-title">Agents</h3>
+
+          <div class="agent-card">
+            <div class="agent-photo-wrap">
+              <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Fayez Kamal" class="agent-photo" />
+              <span class="agent-verified"><i class="fa fa-check"></i></span>
+            </div>
+            <div class="agent-info">
+              <h4 class="agent-name"><a href="#">Fayez Kamal</a></h4>
+              <p><i class="far fa-envelope"></i> <a href="mailto:fayez@citiway.com">fayez@citiway.com</a></p>
+              <p><i class="fa fa-phone"></i> <a href="tel:+971527713111">052 771 3111</a></p>
+            </div>
+          </div>
+
+          <div class="agent-card">
+            <div class="agent-photo-wrap">
+              <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Asad Qadeer" class="agent-photo" />
+              <span class="agent-verified"><i class="fa fa-check"></i></span>
+            </div>
+            <div class="agent-info">
+              <h4 class="agent-name"><a href="#">Asad Qadeer</a></h4>
+              <p><i class="far fa-envelope"></i> <a href="mailto:asad.qadeer@citiway.com">asad.qadeer@citiway.com</a></p>
+              <p><i class="fa fa-phone"></i> <a href="tel:+971525588132">+971 52 558 8132</a></p>
+            </div>
+          </div>
+
+          <div class="agent-card">
+            <div class="agent-photo-wrap">
+              <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Carla Castillo" class="agent-photo" />
+              <span class="agent-verified"><i class="fa fa-check"></i></span>
+            </div>
+            <div class="agent-info">
+              <h4 class="agent-name"><a href="#">Carla Castillo</a></h4>
+              <p><i class="far fa-envelope"></i> <a href="mailto:carla@citiway.com">carla@citiway.com</a></p>
+              <p><i class="fa fa-phone"></i> <a href="tel:+971523319642">+971 52 331 9642</a></p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Property Types Widget -->
+        <div class="widget widget-property-types">
+          <h3 class="widget-title">Property Types</h3>
+          <ul class="property-types-list">
+            <li><a href="#"><i class="fa fa-minus"></i> Apartment</a></li>
+            <li><a href="#"><i class="fa fa-minus"></i> Apartment Building</a></li>
+            <li><a href="#"><i class="fa fa-minus"></i> Office</a></li>
+            <li><a href="#"><i class="fa fa-minus"></i> Shop</a></li>
+            <li><a href="#"><i class="fa fa-minus"></i> Single Family</a></li>
+            <li><a href="#"><i class="fa fa-minus"></i> Villa</a></li>
+          </ul>
+        </div>
+
+        <!-- Featured Properties Widget -->
+        <div class="widget widget-featured-properties">
+          <h3 class="widget-title">Featured Properties</h3>
+          <div class="featured-property-card">
+            <div class="fp-image-wrap">
+              <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=600&q=80" alt="Villa on Hollywood Boulevard" />
+              <div class="fp-tags">
+                <span class="fp-tag tag-sale">For Sale</span>
+                <span class="fp-tag tag-featured">Featured</span>
+                <span class="fp-tag tag-trendy">Trendy</span>
+                <span class="fp-year">Build 2018</span>
+              </div>
+              <div class="fp-nav">
+                <button class="fp-prev"><i class="fa fa-chevron-left"></i></button>
+                <button class="fp-next"><i class="fa fa-chevron-right"></i></button>
+              </div>
+              <div class="fp-actions">
+                <button class="fp-action-btn"><i class="fa fa-heart"></i></button>
+                <button class="fp-action-btn"><i class="fa fa-exchange-alt"></i></button>
+              </div>
+              <div class="fp-price">$740,000</div>
+            </div>
+            <div class="fp-details">
+              <h4><a href="#">Villa on Hollywood Boulevard</a></h4>
+              <p class="fp-address"><i class="fa fa-map-marker-alt"></i> <a href="#">Hatteras Lane, Hollywood, FL 33019, USA</a></p>
+              <div class="fp-specs">
+                <span><i class="fa fa-bed"></i> 4</span>
+                <span><i class="fa fa-bath"></i> 3</span>
+                <span><i class="fa fa-ruler-combined"></i> 2,800 sq ft</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Us Widget -->
+        <div class="widget widget-contact">
+          <h3 class="widget-title">Contact Us</h3>
+          <form class="contact-form">
+            <input type="text" placeholder="Name" />
+            <input type="email" placeholder="Email" />
+            <input type="tel" placeholder="Phone Number" />
+            <textarea placeholder="Message" rows="4"></textarea>
+            <div class="gdpr-row">
+              <label class="gdpr-label">
+                <strong>GDPR Agreement *</strong>
+              </label>
+              <label class="gdpr-check">
+                <input type="checkbox" />
+                <span>I consent to having this website store my submitted information so they can respond to my inquiry.</span>
+              </label>
+            </div>
+            <button type="submit" class="btn-send-message">Send Message</button>
+          </form>
+        </div>
+
+      </aside><!-- /blog-sidebar -->
+
+    </div><!-- /main-grid -->
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="footer-main">
+      <div class="container footer-grid">
+
+        <!-- Footer Logo & Description -->
+        <div class="footer-col footer-about">
+          <a href="#" class="footer-logo">
+            <div class="logo-icon logo-icon-light">
+              <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="30" cy="30" r="28" fill="#0066cc" opacity="0.2"/>
+                <circle cx="30" cy="30" r="24" fill="none" stroke="#0066cc" stroke-width="2"/>
+                <text x="30" y="35" font-size="20" font-weight="bold" text-anchor="middle" fill="#0066cc" font-family="Arial">C</text>
+              </svg>
+            </div>
+            <div class="logo-text">
+              <span class="logo-real">CITI</span>
+              <span class="logo-homes">WAY</span>
+            </div>
+          </a>
+          <p class="footer-desc">Citiway Real Estate is a leading property broker in Dubai, UAE, specializing in luxury villas, apartments, and commercial properties.</p>
+          <p class="footer-desc">We provide exceptional service with integrity, honesty, and a customer-centric approach to all your real estate needs.</p>
+          <div class="footer-social">
+            <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-pinterest-p"></i></a>
+          </div>
+        </div>
+
+        <!-- Footer Nav -->
+        <div class="footer-col footer-nav-col">
+          <ul class="footer-nav">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">For Sale</a></li>
+            <li><a href="#">For Rent</a></li>
+            <li><a href="#">Insights</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Footer Search -->
+        <div class="footer-col footer-search-col">
+          <div class="footer-search-form">
+            <input type="text" placeholder="" />
+            <button>Search</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Footer Bottom Bar -->
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <div class="footer-need-help">
+          <span>Need Help?</span>
+          <a href="tel:+97142772373"><i class="fa fa-phone"></i> +971 4 277 2373</a>
+          <a href="https://wa.me/971527713111"><i class="fab fa-whatsapp"></i> +971 52 771 3111</a>
+          <a href="mailto:info@citiway.com"><i class="far fa-envelope"></i> info@citiway.com</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-copyright">
+      <div class="container footer-copyright-inner">
+        <span>© 2026. Citiway Real Estate. All rights reserved.</span>
+        <span>205, Bayswater Tower, Business Bay, Dubai, UAE</span>
+      </div>
+    </div>
+
+    <!-- Decorative illustration -->
+    <div class="footer-illustration" aria-hidden="true">
+      <svg viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg" class="footer-trees">
+        <!-- Tree 1 -->
+        <ellipse cx="80" cy="100" rx="35" ry="55" fill="#a8d8ea" opacity="0.7"/>
+        <rect x="76" y="140" width="8" height="30" fill="#7fb3c8" opacity="0.6"/>
+        <!-- Tree 2 -->
+        <ellipse cx="140" cy="120" rx="25" ry="40" fill="#b8e4f5" opacity="0.6"/>
+        <rect x="137" y="150" width="6" height="20" fill="#7fb3c8" opacity="0.5"/>
+        <!-- Tree 3 (dark) -->
+        <ellipse cx="200" cy="110" rx="20" ry="50" fill="#6b9ab8" opacity="0.5"/>
+        <rect x="197" y="145" width="6" height="25" fill="#5a8a9f" opacity="0.5"/>
+        <!-- Small bush -->
+        <ellipse cx="250" cy="145" rx="30" ry="20" fill="#a8d8ea" opacity="0.4"/>
+      </svg>
+    </div>
+
+  </footer>
+
+  <!-- Scroll to top button -->
+  <a href="#" class="scroll-top" id="scrollTop">
+    <i class="fa fa-chevron-up"></i>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
